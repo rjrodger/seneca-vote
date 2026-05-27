@@ -19,7 +19,7 @@
     "lodash.groupby": "4.6.0",
     "lodash.ismatch": "4.4.0",
     "moment": "2.29.1",
-    "seneca": "3.23.2",
+    "seneca": "3.27.0",
     "seneca-entity": "13.0.0",
     "seneca-promisify": "2.0.0"
   },
