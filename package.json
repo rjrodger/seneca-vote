@@ -24,8 +24,8 @@
     "seneca-promisify": "2.0.0"
   },
   "devDependencies": {
-    "jasmine": "3.7.0",
-    "nyc": "15.1.0",
+    "jasmine": "6.3.0",
+    "nyc": "18.0.0",
     "seneca-msg-test": "3.1.0"
   }
 }
